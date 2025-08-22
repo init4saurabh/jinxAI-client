@@ -4,7 +4,8 @@ import React,{useState} from 'react'
 const GenerateImages = () => {
 
  const imageStyle = ['Realistic' , 'GhibliArt','Anime Style','3D style','Cartoon style','Portrait style','fantasy style','realistic style']
-      const [selectedStyle, setSelectedStyle] = useState('Realisitc')
+  const [selectedStyle, setSelectedStyle] = useState('Realistic')
+
       const [input,setInput] = useState('')
       const [publish , setPublish] = useState(false)
   
@@ -27,7 +28,7 @@ const GenerateImages = () => {
 
         <div className='mt-3 flex gap-3 flex-wrap sm:max-w-9/11'>
           {imageStyle.map((item)=>(
-            <span onClick={()=> setSelectedStyle(item)} className = {`text-xs px-4 py-1 border rounded-full  cursor-pointer ${selectedStyle === item.text ? 'bg-green-50 text-green-700' : 'text-gray-500 border-gray-300'}`}key={item}>{item}</span>
+            <span onClick={()=> setSelectedStyle(item)} className = {`text-xs px-4 py-1 border rounded-full  cursor-pointer ${selectedStyle === item ? 'bg-green-50 text-green-700' : 'text-gray-500 border-gray-300'}`}key={item}>{item}</span>
           ))}
         </div>
         <div className='my-6 flex items-center gap-2'>
